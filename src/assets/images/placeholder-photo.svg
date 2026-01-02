@@ -1,0 +1,6 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="300" fill="#F7FAFC"/>
+<circle cx="200" cy="100" r="40" fill="#4DAF37"/>
+<path d="M100 200C100 150 150 100 200 100C250 100 300 150 300 200V250H100V200Z" fill="#4DAF37"/>
+<text x="200" y="280" text-anchor="middle" fill="#1A365D" font-size="14" font-family="Arial">Gallery</text>
+</svg>

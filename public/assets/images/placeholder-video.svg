@@ -1,0 +1,6 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="300" fill="#1A365D"/>
+<polygon points="150 100 300 150 150 200" fill="#D4AF37"/>
+<circle cx="200" cy="150" r="50" fill="none" stroke="#D4AF37" stroke-width="4"/>
+<text x="200" y="280" text-anchor="middle" fill="#DAFAFA" font-size="14" font-family="Arial">Video</text>
+</svg>

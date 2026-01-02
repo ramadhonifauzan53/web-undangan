@@ -1,0 +1,299 @@
+.hero-section {
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: linear-gradient(135deg, #1a365d 0%, #2c5282 50%, #2a4365 100%);
+}
+
+.hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    135deg,
+    rgba(26, 54, 93, 0.8) 0%,
+    rgba(26, 54, 93, 0.6) 50%,
+    rgba(26, 54, 93, 0.8) 100%
+  );
+  z-index: 2;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+  text-align: center;
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-title {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  color: var(--color-secondary);
+  margin-bottom: 2rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  animation: fadeInDown 1s ease-out;
+}
+
+.hero-names {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.groom-name,
+.bride-name {
+  font-size: clamp(2rem, 5vw, 3rem);
+  color: var(--color-white);
+  font-weight: 700;
+  margin: 0;
+  position: relative;
+}
+
+.ampersand {
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  color: var(--color-secondary);
+  font-family: var(--font-heading);
+  font-weight: 400;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.hero-date {
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+  color: var(--color-accent);
+  margin-bottom: 3rem;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+.hero-quote {
+  max-width: 600px;
+  margin: 0 auto 3rem;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.hero-quote p {
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+  color: var(--color-white);
+  font-style: italic;
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+
+.quote-source {
+  font-size: clamp(0.8rem, 1.5vw, 0.9rem);
+  color: var(--color-secondary);
+  font-weight: 500;
+}
+
+.countdown-container {
+  margin-bottom: 3rem;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.countdown-title {
+  font-size: clamp(1.2rem, 3vw, 1.5rem);
+  color: var(--color-secondary);
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.countdown-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.countdown-item {
+  text-align: center;
+  padding: 1rem;
+  background: rgba(212, 175, 55, 0.2);
+  border-radius: 12px;
+  border: 2px solid var(--color-secondary);
+  transition: all var(--transition-normal);
+}
+
+.countdown-item:hover {
+  transform: translateY(-5px);
+  background: rgba(212, 175, 55, 0.3);
+}
+
+.countdown-number {
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  font-weight: 700;
+  color: var(--color-white);
+  margin-bottom: 0.5rem;
+  font-family: "Courier New", monospace;
+}
+
+.countdown-label {
+  font-size: clamp(0.7rem, 1.5vw, 0.9rem);
+  color: var(--color-accent);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 500;
+}
+
+.hero-actions {
+  margin-top: 2rem;
+}
+
+.hero-actions .btn {
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+  padding: 1rem 3rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+}
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 4;
+  animation: bounce 2s infinite;
+}
+
+.scroll-arrow {
+  width: 30px;
+  height: 30px;
+  border-right: 3px solid var(--color-secondary);
+  border-bottom: 3px solid var(--color-secondary);
+  transform: rotate(45deg);
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bounce {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    transform: translateX(-50%) translateY(0);
+  }
+  40% {
+    transform: translateX(-50%) translateY(-10px);
+  }
+  60% {
+    transform: translateX(-50%) translateY(-5px);
+  }
+}
+
+.slide-in-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease-out;
+}
+
+.slide-in-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero-content {
+    padding: 1rem;
+  }
+
+  .hero-names {
+    gap: 0.5rem;
+  }
+
+  .countdown-grid {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 300px;
+  }
+
+  .hero-quote {
+    padding: 1.5rem;
+  }
+
+  .countdown-container {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-content {
+    padding: 0.75rem;
+  }
+
+  .hero-quote {
+    padding: 1rem;
+  }
+
+  .countdown-container {
+    padding: 1rem;
+  }
+
+  .countdown-grid {
+    gap: 0.5rem;
+  }
+
+  .countdown-item {
+    padding: 0.75rem;
+  }
+
+  .hero-actions .btn {
+    padding: 0.75rem 2rem;
+  }
+}

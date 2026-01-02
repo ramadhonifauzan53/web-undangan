@@ -1,0 +1,243 @@
+.story-section {
+  background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.story-section .section-title h2 {
+  color: var(--color-white);
+}
+
+.story-section .section-title p {
+  color: var(--color-accent);
+}
+
+.story-timeline {
+  position: relative;
+  max-width: 1000px;
+  margin: 0 auto 4rem;
+  padding: 2rem 0;
+}
+
+.story-timeline::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 3px;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    var(--color-secondary),
+    var(--color-accent),
+    var(--color-secondary)
+  );
+}
+
+.story-item {
+  position: relative;
+  margin-bottom: 4rem;
+  width: 100%;
+}
+
+.story-left {
+  text-align: right;
+}
+
+.story-right {
+  text-align: left;
+}
+
+.story-content {
+  position: relative;
+  display: inline-block;
+  max-width: 45%;
+}
+
+.story-left .story-content {
+  margin-right: auto;
+}
+
+.story-right .story-content {
+  margin-left: auto;
+}
+
+.story-icon {
+  position: absolute;
+  top: 50%;
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, var(--color-secondary), #b8941f);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-white);
+  font-size: 1.5rem;
+  box-shadow: var(--shadow-lg);
+  z-index: 2;
+  transform: translateY(-50%);
+}
+
+.story-left .story-icon {
+  right: -30px;
+}
+
+.story-right .story-icon {
+  left: -30px;
+}
+
+.story-card {
+  background: var(--color-white);
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: var(--shadow-lg);
+  transition: all var(--transition-normal);
+  position: relative;
+  overflow: hidden;
+}
+
+.story-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    var(--color-secondary),
+    var(--color-primary)
+  );
+}
+
+.story-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-xl);
+}
+
+.story-date {
+  font-size: clamp(0.9rem, 1.5vw, 1rem);
+  color: var(--color-secondary);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.story-title {
+  font-size: clamp(1.25rem, 2.5vw, 1.5rem);
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.story-description {
+  font-size: clamp(0.9rem, 1.5vw, 1rem);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+.story-quote {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.quote-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 3rem;
+  text-align: center;
+  backdrop-filter: blur(10px);
+  border: 2px solid var(--color-secondary);
+  position: relative;
+}
+
+.quote-icon {
+  font-size: 3rem;
+  color: var(--color-secondary);
+  margin-bottom: 1.5rem;
+  opacity: 0.7;
+}
+
+.quote-text {
+  font-size: clamp(1.1rem, 2vw, 1.3rem);
+  color: var(--color-white);
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  font-style: italic;
+}
+
+.quote-author {
+  font-size: clamp(0.9rem, 1.5vw, 1rem);
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .story-timeline::before {
+    left: 30px;
+  }
+
+  .story-item {
+    text-align: left !important;
+    margin-bottom: 3rem;
+  }
+
+  .story-content {
+    max-width: calc(100% - 80px);
+    margin-left: 60px !important;
+  }
+
+  .story-icon {
+    left: 0 !important;
+    right: auto !important;
+    width: 50px;
+    height: 50px;
+    font-size: 1.2rem;
+  }
+
+  .story-card {
+    padding: 1.5rem;
+  }
+
+  .quote-card {
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .story-timeline {
+    padding: 1rem 0;
+  }
+
+  .story-item {
+    margin-bottom: 2rem;
+  }
+
+  .story-content {
+    max-width: calc(100% - 70px);
+    margin-left: 50px !important;
+  }
+
+  .story-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+  }
+
+  .story-card {
+    padding: 1rem;
+  }
+
+  .quote-card {
+    padding: 1.5rem;
+  }
+
+  .quote-icon {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+}
